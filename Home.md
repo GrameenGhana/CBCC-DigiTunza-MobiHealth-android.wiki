@@ -1,6 +1,6 @@
 # Welcome to the CBCC-DigiTunza-MobiHealth-android wiki!
 
-## How to upload and Sync content from Google Drive onto Tunza.
+## How to upload and Sync content from Google Drive into Tunza.
 Tunza consists mainly of 6 sections as seen in the image below;
 
 ![](https://dl2.pushbulletusercontent.com/pKTZJFDokDt8GEwHkxcmSbAEqA1XgS8o/2017.03.24%20@%2011:06:50.jpg)
