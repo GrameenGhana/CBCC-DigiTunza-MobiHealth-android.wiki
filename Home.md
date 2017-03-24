@@ -72,14 +72,20 @@ Some apps which can be used to sync from google drive to phone storage;
 
 ### FOLDER STRUCTURE
 
-Tunza -> Pregnancy Messages    -> First Trimester
+Tunza -> 
+
+      -> Pregnancy Messages    -> First Trimester
                                -> Second Trimester
                                -> Third Trimester
+
       -> Baby's First Year
+
       -> Visual Aids           -> Videos
                                -> Audios
                                -> Documents
+
       -> Youth Sexual Health
+
       -> Referral Alert System
 
 
