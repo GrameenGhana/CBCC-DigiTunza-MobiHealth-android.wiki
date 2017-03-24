@@ -40,13 +40,15 @@ Therefore, in Tunza folder, you should have the folder structure as follows:
 
 ## Categorization
 
-         Apart from Visual Aids and Referral Activation System, audio content in each of the remaining folders are grouped according to sub-sections. The audio content in each of these folders are renamed according to the sub_section they belong to and the name of the content separated by and underscore ( _ ).
+Apart from Visual Aids and Referral Activation System, audio content in each of the remaining folders are grouped according to sub-sections. The audio content in each of these folders are renamed according to the sub_section they belong to and the name of the content separated by and underscore ( _ ).
 
 So say in Folder Pregnancy Messages which has 3 main Sections
            1. First Trimester
            2. Second Trimester
            3. Third Trimester
 each of these sections have sub-sections but you do not need to create corresponding folders for each subsection. Instead, just add all the audio files renaming them accordingly in the format: SubSectionName_Filename.(fileformat) as seen in the image below;
+
+
 ![](https://dl2.pushbulletusercontent.com/ldBd0NEYFJHzAmi0crDVBilF1KUI6kLH/2017.03.24%20@%2012:16:34.jpg)
 
 Result:
