@@ -57,11 +57,30 @@ Result:
 ![](https://dl2.pushbulletusercontent.com/3Q4ZO1LBfm4EABJQPsNRXevI4QOQXAh0/2017.03.24%20@%2012:30:23.jpg)
 
 
-When the first section is clicked, It will only contain one audio file named Prog 1.mp3.
+When the first sub section (Antenatal Care) is clicked, It will only contain one audio file named Prog 1.mp3.
+second subsection (IFAS) will only contain one audio file Prog 2.mp3 and the third sub section (Nutrition) will contain Prog 3.mp3. When you add another audio file named Antenatal Care_Test Audio File.mp3 into the First Trimester folder, In the app under Pregnancy Messages -> First Trimester,  Antenatal Care subsection will now have 2 audio files Prog 1.mp3 and Test Audio File.mp3
+
+
+
+Some apps which can be used to sync from google drive to phone storage;
+     1. https://play.google.com/store/apps/details?id=dk.tacit.android.foldersync.lite
 
 
 
 
+
+
+### FOLDER STRUCTURE
+
+Tunza -> Pregnancy Messages    -> First Trimester
+                               -> Second Trimester
+                               -> Third Trimester
+      -> Baby's First Year
+      -> Visual Aids           -> Videos
+                               -> Audios
+                               -> Documents
+      -> Youth Sexual Health
+      -> Referral Alert System
 
 
 
