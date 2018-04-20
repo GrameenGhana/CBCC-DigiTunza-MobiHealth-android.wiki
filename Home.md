@@ -12,7 +12,8 @@ Tunza consists mainly of 6 sections as seen in the image below;
 5. Referral Activation System (Audio content)
 6. Group Meetings
 
-Each of these sections load their content from the phone storage from a folder name Tunza.
+Each of these sections load their content from the phone storage from a folder name (.Tunza) - ### The "." character before the folder name makes the folder and all its content hidden in the phone storage from any file explorer app on the device.
+ 
 Therefore, in Tunza folder, you should have the folder structure as follows:
 
 ### NB: All folder names are in Sentence Case!
